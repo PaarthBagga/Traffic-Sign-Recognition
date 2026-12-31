@@ -1,6 +1,6 @@
 # 🚦 Traffic Sign Recognition: Classical vs Deep Learning
 
-**How well does a traffic sign classifier hold up when the camera image is dark, noisy or blurred? We trained a classical HOG + SVM pipeline and a CNN on the same data and found out.**
+**Which is better at recognizing traffic signs: classical computer vision or deep learning? We built one of each, a HOG + SVM pipeline and a CNN, and compared them on accuracy, speed, size, and how well they hold up when images are dark, noisy or blurred.**
 
 <p align="center">
   <img src="results/plots/comparison_accuracy_by_condition.png" alt="Test accuracy of HOG + SVM vs CNN under clean, dark, noisy and blurred conditions" width="620">
@@ -12,9 +12,9 @@
 
 ## 📌 Overview
 
-Self-driving and driver-assist systems have to read road signs in bad conditions: night driving, rain, motion blur. Deep learning models are the usual answer, but they need lots of data and compute. Classical feature-based pipelines are cheaper, but how much worse are they really, and where do they break?
+Self-driving and driver-assist systems need to read road signs reliably. Deep learning is the usual answer today, but it needs lots of data and compute. Classical computer vision, with hand-made features and a simple classifier, is cheaper and easier to understand. **So is deep learning actually worth it, and by how much?**
 
-We trained both on the **German Traffic Sign Recognition Benchmark (GTSRB)**, 43 sign classes, using **clean images only**. Then we tested both on the same images made darker, noisier and blurrier, to see how much accuracy each one loses.
+We built both approaches and trained them on the **German Traffic Sign Recognition Benchmark (GTSRB)**, 43 sign classes, using the same clean images. Then we compared them head to head: accuracy, speed, model size, and how much accuracy each one loses when the images are darker, noisier or blurrier, like real driving conditions.
 
 ---
 
